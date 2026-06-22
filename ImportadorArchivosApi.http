@@ -1,0 +1,6 @@
+@ImportadorArchivosApi_HostAddress = http://localhost:5209
+
+GET {{ImportadorArchivosApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
